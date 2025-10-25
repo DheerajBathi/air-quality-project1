@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg
+*.egg-info/
+venv/
+.venv/
+
+# Node.js
+node_modules/
+dist/
+build/
+*.local
+
+# Environment files
+.env
+.env.*
+
+# Firebase
+*firebase*adminsdk*.json
+*.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
